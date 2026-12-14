@@ -1,16 +1,14 @@
 
 let weight = 7;
 let deliveryType = "International";
-let restrictedItem = true;
+let restrictedItem = "No";
 
 let charge = 0;
 
-if (restrictedItem) {
+if (restrictedItem==="No") {
     
-     if (weight <= 0) {
-        console.log("Invalid Package Weight");
-    }
-    else if (weight <= 1) {
+  
+    if (weight <= 1) {
         charge = 200;
     }
     else if (weight <= 5) {
@@ -19,8 +17,11 @@ if (restrictedItem) {
     else if (weight <= 10) {
         charge = 1000;
     }
-    else {
+    else if (weight>10) {
         charge = 1500;
+    }
+    else{
+         console.log("Invalid Package Weight");
     }
 
     if (weight > 0) {

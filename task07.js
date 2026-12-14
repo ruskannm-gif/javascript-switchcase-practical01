@@ -2,7 +2,7 @@
 let membershipActive = true;
 let membershipType = "Premium";
 let borrowedBooks = 3;
-let overdueBooks = true;
+let overdueBooks = "No";
 let bookAvailable = true;
 
 let borrowingLimit = 0;
@@ -30,7 +30,7 @@ if (membershipActive) {
 
         if (borrowedBooks < borrowingLimit) {
 
-            if (!overdueBooks) {
+            if (overdueBooks==="No") {
 
                 if (bookAvailable) {
                     console.log("Book Issued Successfully");
